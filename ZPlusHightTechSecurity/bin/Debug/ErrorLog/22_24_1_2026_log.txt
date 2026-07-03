@@ -1,0 +1,25 @@
+-------------  Date:-24-01-2026 22:14:24-------Page;- frmReplaceMent
+Target:- User:- 1
+Module:- ZPlusHightTechSecurity
+System:- KARANMISTRY
+Stack Trace:- Purpose:- Column 'dtDispatchDate' does not belong to table Table1.
+-------------  Date:-24-01-2026 22:14:29-------Page;- frmReplaceMent
+Target:- User:- 1
+Module:- ZPlusHightTechSecurity
+System:- KARANMISTRY
+Stack Trace:- Purpose:- Column 'dtDispatchDate' does not belong to table Table1.
+-------------  Date:-24-01-2026 22:15:19-------Page;- frmReplaceMent
+Target:- User:- 1
+Module:- PrintingApp
+System:- KARANMISTRY
+Stack Trace:- Purpose:- Column 'varModelNo' does not belong to table .
+-------------  Date:-24-01-2026 22:53:50-------Page;- frmReplaceMent
+Target:- User:- 1
+Module:- ZPlusHightTechSecurity
+System:- KARANMISTRY
+Stack Trace:- Purpose:- The document has no pages.
+-------------  Date:-24-01-2026 22:53:58-------Page;- frmReplaceMent
+Target:- User:- 1
+Module:- ZPlusHightTechSecurity
+System:- KARANMISTRY
+Stack Trace:- Purpose:- The document has no pages.

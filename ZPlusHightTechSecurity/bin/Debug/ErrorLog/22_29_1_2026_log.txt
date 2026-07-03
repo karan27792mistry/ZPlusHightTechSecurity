@@ -1,0 +1,5 @@
+-------------  Date:-29-01-2026 22:40:44-------Page;- frmReplaceMent
+Target:- User:- 1
+Module:- PrintingApp
+System:- KARANMISTRY
+Stack Trace:- Purpose:- Column 'varModelNo' does not belong to table .

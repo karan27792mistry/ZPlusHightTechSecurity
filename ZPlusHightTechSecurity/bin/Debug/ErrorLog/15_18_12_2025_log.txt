@@ -1,0 +1,25 @@
+-------------  Date:-18-12-2025 15:30:31-------Page;- frmQuoteProductPopup
+Target:- User:- 1
+Module:- PrintingApp
+System:- KARANMISTRY
+Stack Trace:- Purpose:- Column 'varModelNo' does not belong to table .
+-------------  Date:-18-12-2025 15:30:39-------Page;- frmQuoteProductPopup
+Target:- User:- 1
+Module:- PrintingApp
+System:- KARANMISTRY
+Stack Trace:- Purpose:- Column 'varModelNo' does not belong to table .
+-------------  Date:-18-12-2025 15:34:13-------Page;- frmQuoteProductPopup
+Target:- User:- 1
+Module:- PrintingApp
+System:- KARANMISTRY
+Stack Trace:- Purpose:- Column 'varModelNo' does not belong to table .
+-------------  Date:-18-12-2025 15:40:02-------Page;- frmQuoteProductPopup
+Target:- User:- 1
+Module:- PrintingApp
+System:- KARANMISTRY
+Stack Trace:- Purpose:- Column 'varModelNo' does not belong to table .
+-------------  Date:-18-12-2025 15:47:20-------Page;- frmQuoteProductPopup
+Target:- User:- 1
+Module:- PrintingApp
+System:- KARANMISTRY
+Stack Trace:- Purpose:- Column 'varModelNo' does not belong to table .

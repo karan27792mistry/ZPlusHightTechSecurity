@@ -1,0 +1,50 @@
+-------------  Date:-09-01-2026 22:20:01-------Page;- frmReplaceMent
+Target:- User:- 1
+Module:- PrintingApp
+System:- KARANMISTRY
+Stack Trace:- Purpose:- Column 'varModelNo' does not belong to table .
+-------------  Date:-09-01-2026 22:20:24-------Page;- frmReplaceMent
+Target:- User:- 1
+Module:- PrintingApp
+System:- KARANMISTRY
+Stack Trace:- Purpose:- Column 'varModelNo' does not belong to table .
+-------------  Date:-09-01-2026 22:21:00-------Page;- frmReplaceMent
+Target:- User:- 1
+Module:- ZPlusHightTechSecurity
+System:- KARANMISTRY
+Stack Trace:- Purpose:- Invalid object name 'dbo.Replacement_Product_Ms'.
+-------------  Date:-09-01-2026 22:23:12-------Page;- frmReplaceMent
+Target:- User:- 1
+Module:- ZPlusHightTechSecurity
+System:- KARANMISTRY
+Stack Trace:- Purpose:- The given ColumnMapping does not match up with any column in the source or destination.
+-------------  Date:-09-01-2026 22:25:49-------Page;- frmReplaceMent
+Target:- User:- 1
+Module:- PrintingApp
+System:- KARANMISTRY
+Stack Trace:- Purpose:- Column 'varModelNo' does not belong to table .
+-------------  Date:-09-01-2026 22:30:15-------Page;- frmReplaceMent
+Target:- User:- 1
+Module:- PrintingApp
+System:- KARANMISTRY
+Stack Trace:- Purpose:- Column 'varModelNo' does not belong to table .
+-------------  Date:-09-01-2026 22:33:03-------Page;- frmReplaceMent
+Target:- User:- 1
+Module:- PrintingApp
+System:- KARANMISTRY
+Stack Trace:- Purpose:- Column 'varModelNo' does not belong to table .
+-------------  Date:-09-01-2026 22:33:52-------Page;- frmReplaceMent
+Target:- User:- 1
+Module:- PrintingApp
+System:- KARANMISTRY
+Stack Trace:- Purpose:- Column 'varModelNo' does not belong to table .
+-------------  Date:-09-01-2026 22:34:12-------Page;- frmReplaceMent
+Target:- User:- 1
+Module:- PrintingApp
+System:- KARANMISTRY
+Stack Trace:- Purpose:- Column 'varModelNo' does not belong to table .
+-------------  Date:-09-01-2026 22:34:30-------Page;- frmReplaceMent
+Target:- User:- 1
+Module:- PrintingApp
+System:- KARANMISTRY
+Stack Trace:- Purpose:- Column 'varModelNo' does not belong to table .

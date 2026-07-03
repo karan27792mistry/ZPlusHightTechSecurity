@@ -1,0 +1,15 @@
+-------------  Date:-23-01-2026 20:04:12-------Page;- frmReplaceMent
+Target:- User:- 1
+Module:- PrintingApp
+System:- KARANMISTRY
+Stack Trace:- Purpose:- Column 'varModelNo' does not belong to table .
+-------------  Date:-23-01-2026 20:04:34-------Page;- frmReplaceMent
+Target:- User:- 1
+Module:- PrintingApp
+System:- KARANMISTRY
+Stack Trace:- Purpose:- Column 'varModelNo' does not belong to table .
+-------------  Date:-23-01-2026 20:06:53-------Page;- frmReplaceMent
+Target:- User:- 1
+Module:- ZPlusHightTechSecurity
+System:- KARANMISTRY
+Stack Trace:- Purpose:- String was not recognized as a valid DateTime.Couldn't store <> in dtDispatchDate Column.  Expected type is DateTime.

@@ -1,0 +1,35 @@
+-------------  Date:-31-01-2026 10:01:05-------Page;- frmReplaceMent
+Target:- User:- 1
+Module:- PrintingApp
+System:- KARANMISTRY
+Stack Trace:- Purpose:- Column 'varModelNo' does not belong to table .
+-------------  Date:-31-01-2026 10:08:19-------Page;- frmReplaceMent
+Target:- User:- 1
+Module:- ZPlusHightTechSecurity
+System:- KARANMISTRY
+Stack Trace:- Purpose:- Object reference not set to an instance of an object.
+-------------  Date:-31-01-2026 10:29:37-------Page;- frmQuoteProductPopup
+Target:- User:- 1
+Module:- PrintingApp
+System:- KARANMISTRY
+Stack Trace:- Purpose:- Column 'varModelNo' does not belong to table .
+-------------  Date:-31-01-2026 10:29:42-------Page;- frmQuoteProductPopup
+Target:- User:- 1
+Module:- ZPlusHightTechSecurity
+System:- KARANMISTRY
+Stack Trace:- Purpose:- Cannot access a closed file.
+-------------  Date:-31-01-2026 10:36:18-------Page;- frmQuoteProductPopup
+Target:- User:- 1
+Module:- PrintingApp
+System:- KARANMISTRY
+Stack Trace:- Purpose:- Column 'varModelNo' does not belong to table .
+-------------  Date:-31-01-2026 10:37:00-------Page;- frmQuoteProductPopup
+Target:- User:- 1
+Module:- PrintingApp
+System:- KARANMISTRY
+Stack Trace:- Purpose:- Column 'varModelNo' does not belong to table .
+-------------  Date:-31-01-2026 10:37:41-------Page;- frmQuoteProductPopup
+Target:- User:- 1
+Module:- PrintingApp
+System:- KARANMISTRY
+Stack Trace:- Purpose:- Column 'varModelNo' does not belong to table .

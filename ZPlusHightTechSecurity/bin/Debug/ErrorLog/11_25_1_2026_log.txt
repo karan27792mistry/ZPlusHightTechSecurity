@@ -1,0 +1,10 @@
+-------------  Date:-25-01-2026 11:50:54-------Page;- frmReplaceMent
+Target:- User:- 1
+Module:- ZPlusHightTechSecurity
+System:- KARANMISTRY
+Stack Trace:- Purpose:- Column 'dtReceiveDate' does not belong to table Table1.
+-------------  Date:-25-01-2026 11:54:02-------Page;- frmReplaceMent
+Target:- User:- 1
+Module:- ZPlusHightTechSecurity
+System:- KARANMISTRY
+Stack Trace:- Purpose:- Column 'dtReceiveDate' does not belong to table Table1.
